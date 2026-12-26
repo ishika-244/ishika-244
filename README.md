@@ -1,4 +1,4 @@
-# Ishika Jaswal
+# Ishika 
 
 ### About
 I am an M.Tech student in Artificial Intelligence and Machine Learning, interested in exploring both traditional machine learning approaches and emerging AI technologies. I enjoy experimenting with models, understanding their behaviour and exploring how different techniques can be combined to solve practical problems.
